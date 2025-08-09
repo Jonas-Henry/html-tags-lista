@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #E9E9E9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+ol li::marker {
+  color: #fac600;
+}
+
+.conteudo{
+    width: 350px;
+    background-color: #FFFFFF;
+    padding: 40px 50px;
+}
+
+.conteudo img{
+    margin: 0 auto;
+    margin-bottom: 30px;
+    display: block;
+}
+
+.conteudo .detalhe{
+    margin-bottom: 20px;
+}
+
+.conteudo :where(h1, h2){
+    text-align: center;
+}
+
+.conteudo h1{
+    margin-bottom: 16px;
+    font-size: 24px;
+}
+
+.conteudo h2{
+    font-size: 16px;
+}
+
+.conteudo h2 span{
+    font-size: 40px;
+    color: #fac600
+}
+
+.conteudo li{
+    margin-bottom: 10px;
+}
